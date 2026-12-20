@@ -8,14 +8,6 @@ cse194/
 └── backend/    FastAPI + PostgreSQL service that serves metrics by county and year
 ```
 
-## Project Documentation
-
-| Document | What it covers |
-| --- | --- |
-| [MVP Prototype: Scope, Limitations & Roadmap](docs/01-mvp-prototype.md) | The first working prototype, what it could and could not do, and the plan to the final release |
-| [Responsible Data Practices: Accountability & Ethical Trade-offs](docs/02-accountability-and-ethics.md) | Who is accountable for what, bias in the data sources (Zillow, US Census), and how users can raise concerns |
-| [Project Retrospective: Power, Representation & Equity](docs/03-retrospective.md) | What building the dashboard taught us about tech companies' power, Census race categories, accessibility, and the responsibilities of technologists |
-
 ## AI Use Disclosure: 
 AI was used heavily in the development and deployment of this dashboard. AI was also used in the development of our documentation and README, but only for polishing our wording. 
 
